@@ -5,10 +5,10 @@ export default function Sidebar() {
   return (
     <aside className="sidebar">
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '40px' }}>
-        <div style={{ width: '32px', height: '32px', background: 'var(--accent-blue)', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <div style={{ width: '32px', height: '32px', background: 'var(--primary)', borderRadius: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <Zap size={20} color="white" fill="white" />
         </div>
-        <h2 style={{ fontSize: '18px', fontWeight: '600', m: 0 }}>Cockpit</h2>
+        <h2 style={{ fontSize: '18px', fontWeight: '600', margin: 0 }}>Cockpit</h2>
       </div>
 
       <nav style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -23,8 +23,8 @@ export default function Sidebar() {
         </div>
       </nav>
       
-      <div style={{ marginTop: 'auto', padding: '16px', borderRadius: '12px', background: 'rgba(255,255,255,0.03)', textAlign: 'center' }}>
-        <p style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>Powered by <strong>enParadigm AI</strong></p>
+      <div style={{ marginTop: 'auto', padding: '16px', borderRadius: '12px', background: 'var(--surface-muted)', textAlign: 'center' }}>
+        <p style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>Powered by <strong style={{color: 'var(--text-primary)'}}>enParadigm AI</strong></p>
       </div>
     </aside>
   );
@@ -38,9 +38,9 @@ function NavItem({ icon, label, active }) {
     padding: '10px 12px',
     borderRadius: '10px',
     cursor: 'pointer',
-    color: active ? 'var(--text-primary)' : 'var(--text-secondary)',
-    background: active ? 'linear-gradient(90deg, rgba(91, 140, 255, 0.1), transparent)' : 'transparent',
-    borderLeft: active ? '3px solid var(--accent-blue)' : '3px solid transparent',
+    color: active ? 'var(--primary)' : 'var(--text-secondary)',
+    background: active ? 'var(--primary-soft)' : 'transparent',
+    border: active ? '1px solid var(--primary-border)' : '1px solid transparent',
     transition: 'all 0.2s ease'
   };
 

@@ -92,7 +92,7 @@ export default function ResultScreen() {
 
           <Card style={{ background: 'rgba(91, 140, 255, 0.05)', borderColor: 'rgba(91, 140, 255, 0.2)' }}>
             <div style={{ display: 'flex', alignItems: 'flex-start', gap: '16px' }}>
-               <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'linear-gradient(135deg, var(--accent-blue), var(--accent-violet))', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+               <div style={{ width: '40px', height: '40px', borderRadius: '10px', background: 'linear-gradient(135deg, var(--primary), var(--primary))', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                  <Clock size={20} color="white" />
                </div>
                <div>

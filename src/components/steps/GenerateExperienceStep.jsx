@@ -30,7 +30,7 @@ export default function GenerateExperienceStep({ generationComplete, setGenerati
       {!isComplete ? (
         <div style={{ textAlign: 'center', maxWidth: '600px', width: '100%' }}>
           <div style={{ marginBottom: '40px', display: 'flex', justifyContent: 'center' }}>
-            <div style={{ width: '64px', height: '64px', borderRadius: '50%', background: 'linear-gradient(135deg, var(--accent-blue), var(--accent-violet))', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: 'var(--shadow-glow)' }} className="animate-pulse">
+            <div style={{ width: '64px', height: '64px', borderRadius: '50%', background: 'linear-gradient(135deg, var(--primary), var(--primary))', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: 'var(--shadow-glow)' }} className="animate-pulse">
                <Sparkles size={32} color="white" />
             </div>
           </div>
@@ -42,7 +42,7 @@ export default function GenerateExperienceStep({ generationComplete, setGenerati
                 <div key={idx} style={{ 
                   display: 'flex', alignItems: 'center', gap: '16px',
                   opacity: currentActionIndex >= idx ? 1 : 0.2,
-                  color: currentActionIndex === idx ? 'var(--accent-cyan)' : 'var(--text-primary)',
+                  color: currentActionIndex === idx ? 'var(--primary)' : 'var(--text-primary)',
                   transition: 'all 0.4s ease'
                 }}>
                   <div style={{ width: '20px', height: '20px', borderRadius: '50%', border: currentActionIndex > idx ? 'none' : '1px solid currentColor', background: currentActionIndex > idx ? 'var(--success)' : 'transparent', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>

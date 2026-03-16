@@ -38,13 +38,13 @@ export default function AvatarGenerationStep({ personaConfig, selectedAvatar, se
 
       {isActive && !isComplete && (
         <Card style={{ margin: '40px auto', maxWidth: '500px', textAlign: 'center', padding: '40px' }}>
-           <div style={{ width: '48px', height: '48px', margin: '0 auto 24px', borderRadius: '50%', background: 'var(--accent-blue)', opacity: 0.8 }} className="animate-pulse" />
+           <div style={{ width: '48px', height: '48px', margin: '0 auto 24px', borderRadius: '50%', background: 'var(--primary)', opacity: 0.8 }} className="animate-pulse" />
            <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
              {avatarSequence.map((step, idx) => (
                 <div key={idx} style={{ 
                   display: 'flex', alignItems: 'center', gap: '12px',
                   opacity: currentActionIndex >= idx ? 1 : 0.2,
-                  color: currentActionIndex === idx ? 'var(--accent-cyan)' : 'var(--text-primary)',
+                  color: currentActionIndex === idx ? 'var(--primary)' : 'var(--text-primary)',
                   transition: 'all 0.4s ease'
                 }}>
                   <div style={{ width: '16px', height: '16px', borderRadius: '50%', border: currentActionIndex > idx ? 'none' : '1px solid currentColor', background: currentActionIndex > idx ? 'var(--success)' : 'transparent', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
@@ -68,7 +68,8 @@ export default function AvatarGenerationStep({ personaConfig, selectedAvatar, se
                   style={{ 
                     cursor: 'pointer',
                     width: '220px',
-                    borderColor: selectedAvatar === avatar.id ? 'var(--accent-blue)' : 'var(--border)',
+                    borderColor: selectedAvatar === avatar.id ? 'var(--primary)' : 'transparent',
+                    boxShadow: selectedAvatar === avatar.id ? '0 0 0 2px var(--primary)' : 'var(--shadow-soft)',
                     padding: '8px',
                     transition: 'all 0.2s',
                     transform: selectedAvatar === avatar.id ? 'translateY(-4px)' : 'none'

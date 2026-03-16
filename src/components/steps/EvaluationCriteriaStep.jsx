@@ -34,15 +34,15 @@ export default function EvaluationCriteriaStep({ criteria, setCriteria }) {
         </div>
 
         <div>
-          <Card elevated style={{ background: 'linear-gradient(180deg, rgba(25, 33, 54, 0.6), rgba(18, 25, 43, 0.8))', textAlign: 'center', padding: '32px 20px' }}>
+          <Card elevated style={{ background: 'var(--surface)', textAlign: 'center', padding: '32px 20px' }}>
              <h3 style={{ fontSize: '15px', color: 'var(--text-primary)', marginBottom: '24px' }}>Evaluation Preview</h3>
              
-             <div style={{ margin: '0 auto 24px', width: '120px', height: '120px', borderRadius: '50%', border: '4px solid var(--accent-blue)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column' }}>
+             <div style={{ margin: '0 auto 24px', width: '120px', height: '120px', borderRadius: '50%', border: '4px solid var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column' }}>
                 <span style={{ fontSize: '32px', fontWeight: 'bold', color: 'var(--text-primary)' }}>- / -</span>
                 <span style={{ fontSize: '12px', color: 'var(--text-secondary)' }}>Score</span>
              </div>
 
-             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', color: 'var(--accent-cyan)' }}>
+             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px', color: 'var(--primary)' }}>
                 <Target size={16} />
                 <span style={{ fontSize: '13px', fontWeight: '500' }}>Skill Radar Active</span>
              </div>

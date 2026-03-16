@@ -26,7 +26,7 @@ export default function UploadDocumentsStep({ uploadedFiles, setUploadedFiles })
 
       <Card style={{ 
         borderStyle: 'dashed', 
-        borderColor: isDragOver ? 'var(--accent-blue)' : 'var(--border)',
+        borderColor: isDragOver ? 'var(--primary)' : 'var(--border)',
         background: isDragOver ? 'rgba(91, 140, 255, 0.05)' : 'linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01))',
         transition: 'all 0.2s ease',
         textAlign: 'center',
@@ -42,7 +42,7 @@ export default function UploadDocumentsStep({ uploadedFiles, setUploadedFiles })
           width: '64px', height: '64px', borderRadius: '50%', background: 'rgba(91, 140, 255, 0.1)', 
           margin: '0 auto 20px', display: 'flex', alignItems: 'center', justifyContent: 'center' 
         }}>
-          <Upload size={32} color="var(--accent-blue)" />
+          <Upload size={32} color="var(--primary)" />
         </div>
         <h3 style={{ fontSize: '18px', color: 'var(--text-primary)', marginBottom: '8px' }}>
           Drag & drop files here to upload
@@ -64,7 +64,7 @@ export default function UploadDocumentsStep({ uploadedFiles, setUploadedFiles })
         {uploadedFiles.map(file => (
           <div key={file.id} className="card" style={{ padding: '16px', display: 'flex', alignItems: 'center', gap: '16px' }}>
             <div style={{ width: '40px', height: '40px', borderRadius: '8px', background: 'rgba(139, 92, 246, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-               <FileText size={20} color="var(--accent-violet)" />
+               <FileText size={20} color="var(--primary)" />
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <p style={{ fontSize: '14px', fontWeight: '500', color: 'var(--text-primary)', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis', margin: 0 }}>

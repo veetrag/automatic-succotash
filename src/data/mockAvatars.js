@@ -1,7 +1,7 @@
 export const mockAvatars = [
-  { id: 1, imageUrl: "https://i.pravatar.cc/300?img=47", name: "Option 1" },
-  { id: 2, imageUrl: "https://i.pravatar.cc/300?img=44", name: "Option 2" },
-  { id: 3, imageUrl: "https://i.pravatar.cc/300?img=45", name: "Option 3" },
+  { id: 1, imageUrl: "/avatars/corporate_woman_1.png", name: "Option 1" },
+  { id: 2, imageUrl: "/avatars/corporate_woman_2.png", name: "Option 2" },
+  { id: 3, imageUrl: "/avatars/corporate_woman_3.png", name: "Option 3" },
 ];
 
 export const defaultPersona = {

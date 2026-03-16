@@ -26,7 +26,7 @@ export default function PublishStep({ publishTarget, setPublishTarget, nextStep 
             value={publishTarget}
             onChange={(e) => setPublishTarget(e.target.value)}
             style={{
-              width: '100%', background: 'rgba(255,255,255,0.03)', border: '1px solid var(--border)', borderRadius: '12px',
+              width: '100%', background: 'var(--surface-muted)', border: '1px solid var(--border)', borderRadius: '12px',
               padding: '12px 16px', color: 'var(--text-primary)', fontSize: '14px', appearance: 'none', marginBottom: '24px'
             }}
           >
@@ -44,7 +44,7 @@ export default function PublishStep({ publishTarget, setPublishTarget, nextStep 
                 <span key={lvl} style={{ 
                   fontSize: '12px', 
                   fontWeight: difficulty === i + 1 ? '600' : '400',
-                  color: difficulty === i + 1 ? 'var(--accent-blue)' : 'var(--text-secondary)'
+                  color: difficulty === i + 1 ? 'var(--primary)' : 'var(--text-secondary)'
                 }}>
                   {lvl}
                 </span>
@@ -52,9 +52,9 @@ export default function PublishStep({ publishTarget, setPublishTarget, nextStep 
           </div>
 
           <div style={{ position: 'relative', width: '100%', height: '32px', display: 'flex', alignItems: 'center' }}>
-             <div style={{ position: 'absolute', width: '100%', height: '4px', background: 'rgba(255,255,255,0.1)', borderRadius: '2px' }} />
+             <div style={{ position: 'absolute', width: '100%', height: '4px', background: 'var(--surface-muted)', borderRadius: '2px' }} />
              <div style={{ 
-               position: 'absolute', height: '4px', background: 'var(--accent-blue)', borderRadius: '2px',
+               position: 'absolute', height: '4px', background: 'var(--primary)', borderRadius: '2px',
                width: `${((difficulty - 1) / 3) * 100}%`, transition: 'width 0.3s ease'
              }} />
              <input 
@@ -75,7 +75,7 @@ export default function PublishStep({ publishTarget, setPublishTarget, nextStep 
         </Card>
 
         <div>
-          <Card elevated style={{ background: 'linear-gradient(180deg, rgba(25, 33, 54, 0.6), rgba(18, 25, 43, 0.8))', padding: '32px 24px' }}>
+          <Card elevated style={{ background: 'var(--surface)', padding: '32px 24px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '16px', marginBottom: '24px' }}>
                <div style={{ width: '48px', height: '48px', borderRadius: '12px', background: 'rgba(34, 197, 94, 0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                  <Shield size={24} color="var(--success)" />
@@ -87,9 +87,9 @@ export default function PublishStep({ publishTarget, setPublishTarget, nextStep 
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '32px' }}>
-               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}><CheckCircle size={16} color="var(--accent-cyan)" /> <span style={{ fontSize: '14px', color: 'var(--text-primary)' }}>Analytics tracking enabled</span></div>
-               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}><CheckCircle size={16} color="var(--accent-cyan)" /> <span style={{ fontSize: '14px', color: 'var(--text-primary)' }}>Mobile responsive</span></div>
-               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}><CheckCircle size={16} color="var(--accent-cyan)" /> <span style={{ fontSize: '14px', color: 'var(--text-primary)' }}>Accessibility checked</span></div>
+               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}><CheckCircle size={16} color="var(--primary)" /> <span style={{ fontSize: '14px', color: 'var(--text-primary)' }}>Analytics tracking enabled</span></div>
+               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}><CheckCircle size={16} color="var(--primary)" /> <span style={{ fontSize: '14px', color: 'var(--text-primary)' }}>Mobile responsive</span></div>
+               <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}><CheckCircle size={16} color="var(--primary)" /> <span style={{ fontSize: '14px', color: 'var(--text-primary)' }}>Accessibility checked</span></div>
             </div>
 
             <button 

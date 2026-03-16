@@ -25,22 +25,21 @@ export default function TopPipelineBar({ currentStep }) {
                     width: '24px',
                     height: '24px',
                     borderRadius: '50%',
-                    background: isActive ? 'var(--accent-blue)' : (isCompleted ? 'var(--success)' : 'transparent'),
-                    border: isActive || isCompleted ? 'none' : '1px solid var(--text-secondary)',
+                    background: isActive ? 'var(--primary)' : (isCompleted ? 'var(--success)' : '#ffffff'),
+                    border: isActive || isCompleted ? 'none' : '1px solid var(--border)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     fontSize: '12px',
                     fontWeight: 'bold',
                     color: isActive || isCompleted ? '#fff' : 'var(--text-secondary)',
-                    boxShadow: isActive ? '0 0 10px rgba(91,140,255,0.4)' : 'none'
                   }}>
                     {isCompleted ? '✓' : (index + 1)}
                   </div>
                   <span style={{ 
                     fontSize: '14px', 
                     fontWeight: isActive ? '600' : '400',
-                    color: isActive ? 'var(--accent-cyan)' : (isCompleted ? 'var(--text-primary)' : 'var(--text-secondary)'),
+                    color: isActive ? 'var(--primary)' : (isCompleted ? 'var(--text-primary)' : 'var(--text-secondary)'),
                     transition: 'all 0.3s ease'
                   }}>
                     {step}
@@ -51,7 +50,7 @@ export default function TopPipelineBar({ currentStep }) {
                   <div style={{
                     width: '24px',
                     height: '2px',
-                    background: isCompleted ? 'var(--success)' : 'var(--border)',
+                    background: 'var(--border-soft)',
                     flexShrink: 0
                   }} />
                 )}

@@ -1,7 +1,7 @@
 export const mockSuggestions = [
   "Improve scenario realism",
-  "Add emotional tension",
-  "Strengthen learning objective alignment",
-  "Increase challenge level",
-  "Add follow-up objection"
+  "Add a tougher customer objection",
+  "Strengthen policy alignment",
+  "Increase coaching specificity",
+  "Refine learning objective fit"
 ];

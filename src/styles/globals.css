@@ -29,6 +29,6 @@ button {
 }
 
 a {
-  color: var(--accent-blue);
+  color: var(--primary);
   text-decoration: none;
 }

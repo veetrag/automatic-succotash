@@ -55,7 +55,7 @@ export default function PersonaVoiceStep({ personaConfig, setPersonaConfig }) {
             <div style={{ marginTop: '20px', padding: '24px', background: 'rgba(255,255,255,0.02)', borderRadius: '12px', border: '1px solid var(--border)', display: 'flex', alignItems: 'center', gap: '16px' }}>
               <button 
                 onClick={() => setIsPlaying(!isPlaying)}
-                style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'var(--accent-blue)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: 'none', cursor: 'pointer' }}
+                style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'var(--primary)', display: 'flex', alignItems: 'center', justifyContent: 'center', border: 'none', cursor: 'pointer' }}
               >
                 <Play size={16} color="white" fill="white" />
               </button>
@@ -66,7 +66,7 @@ export default function PersonaVoiceStep({ personaConfig, setPersonaConfig }) {
                   return (
                     <div key={i} className={isPlaying ? "waveform-bar" : ""} style={{ 
                       width: '3px', 
-                      background: 'var(--accent-violet)', 
+                      background: 'var(--primary)', 
                       borderRadius: '2px',
                       height: isPlaying ? `${baseHeight}%` : '20%',
                       transition: 'height 0.2s',
